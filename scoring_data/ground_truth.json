@@ -1,0 +1,87 @@
+{
+  "theorem_3": {
+    "statement_accuracy": [
+      "manifold family M",
+      "ambient Euclidean dimension d",
+      "no-augmentation",
+      "n · δ^d ≤ c log n",
+      "minimax error",
+      "(log n / n)^{1/d}"
+    ],
+    "proof_structure": [
+      "null hypothesis H0",
+      "alternative hypothesis H1",
+      "mixture distribution P1",
+      "chi-square divergence",
+      "fuzzy hypothesis testing",
+      "minimax lower bound"
+    ],
+    "technical_correctness": [
+      "condition number",
+      "reach",
+      "δ-packing",
+      "bounded volume",
+      "i.i.d. samples",
+      "Lemma A.1",
+      "Lemma A.2",
+      "χ²(P1, P0)"
+    ],
+    "lemmas": [
+      "Lemma A.1",
+      "Lemma A.2", 
+      "Lemma A.3",
+      "chi-square divergence bound",
+      "fuzzy hypothesis testing",
+      "packing lower bound"
+    ],
+    "clarity": [
+      "clearly defines",
+      "states assumptions",
+      "explains separation",
+      "concludes error bound",
+      "self-contained"
+    ]
+  },
+  "theorem_5": {
+    "statement_accuracy": [
+      "augmentation model",
+      "effective dimension d_s",
+      "d_s-dimensional subspace",
+      "n · δ^{d_s} ≤ c log n",
+      "minimal resolvable separation",
+      "(log n / n)^{1/d_s}"
+    ],
+    "proof_structure": [
+      "null hypothesis H0",
+      "alternative hypothesis H1", 
+      "fiber structure",
+      "equivalence class",
+      "chi-square divergence",
+      "fuzzy hypothesis testing"
+    ],
+    "technical_correctness": [
+      "augmentation subgroup",
+      "effective density",
+      "d_s-dimensional packing",
+      "independent fibers",
+      "Lemma A.1",
+      "Lemma A.2",
+      "χ²(P1, P0)"
+    ],
+    "lemmas": [
+      "Lemma A.1",
+      "Lemma A.2",
+      "Lemma A.3",
+      "chi-square divergence bound",
+      "fuzzy hypothesis testing",
+      "packing lower bound"
+    ],
+    "clarity": [
+      "contrasts with Theorem 3",
+      "explains d_s role",
+      "describes augmentation effect",
+      "clearly defines",
+      "self-contained"
+    ]
+  }
+}

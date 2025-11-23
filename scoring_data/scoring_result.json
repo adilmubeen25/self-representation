@@ -1,0 +1,25 @@
+{
+  "score": 0.125,
+  "metadata": {
+    "theorem_3": {
+      "dimensions": {
+        "statement_accuracy": 0.0,
+        "proof_structure": 0.5,
+        "technical_correctness": 0.25,
+        "lemmas": 0.16666666666666666,
+        "clarity": 0.0
+      },
+      "score": 0.18333333333333332
+    },
+    "theorem_5": {
+      "dimensions": {
+        "statement_accuracy": 0.16666666666666666,
+        "proof_structure": 0.16666666666666666,
+        "technical_correctness": 0.0,
+        "lemmas": 0.0,
+        "clarity": 0.0
+      },
+      "score": 0.06666666666666667
+    }
+  }
+}
